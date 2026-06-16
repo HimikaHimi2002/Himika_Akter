@@ -19,15 +19,7 @@ I am passionate about programming and enjoy working with different technologies 
 
 ## I Code With
 
-* C
-* C++
-* Python
-* Dart
-* Flutter
-* Git
-* GitHub
-* HTML
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,python,dart,flutter,git,github,html,css,vscode,androidstudio)](https://skillicons.dev)
 
 ## Social Links
-
 * Email: himikahimi2002@gmail.com
